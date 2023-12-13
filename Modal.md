@@ -19,5 +19,4 @@
                 %button.text-gray-500.hover:text-gray-700{"@click"=>"modelOpen = false"}
                   = raw x_circle_icon('h-6 w-6')
             .p-5 
-              //1
               %h1 content

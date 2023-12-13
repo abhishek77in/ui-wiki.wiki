@@ -1,3 +1,4 @@
+![](https://res.cloudinary.com/dgk7g7obu/image/upload/v1702454389/wiki/Screenshot_2023-12-13_at_1.23.14_PM_jm8jvm.png)
 ```haml
 .max-w-lg
     .mb-4

@@ -1,3 +1,4 @@
+```haml
 %div{"x-data" => "{ modelOpen: false }"}
     %button.bg-white.inline-flex.items-center.border.border-gray-200.px-1.py-1.rounded-full.h-9{'@click' => 'modelOpen =!modelOpen'} 
       .inline-flex.items-center.justify-center.bg-blue-50.p-1.rounded-full.h-7.w-7.relative

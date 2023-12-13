@@ -20,7 +20,7 @@
         .text-red-500.text-sm This is error message.
 
     .mb-4
-      %label.text-sm.text-gray-700.mb-1 Error
+      %label.text-sm.text-gray-700.mb-1 sucess
       %input.text-sm.w-full.bg-white.border.border-gray-300.rounded-md.py-2.px-4.shadow-sm.text-gray-700.border-green-300.focus:border-green-500.focus:ring-green-500{:type => "text"}/
       .flex.items-center.mt-1
         = raw check_circle_outline('h-4 w-4 mr-2 text-green-500')

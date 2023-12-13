@@ -1,3 +1,6 @@
+
+![Screenshot 2023-12-13 at 3 22 51 PM](https://github.com/abhishek77in/ui-wiki/assets/56148328/4739317e-3a97-4f96-99de-8229b069c294)
+
 Using alpine JS the below code can be used to open modal on click of button.
 ```haml
 %div{"x-data" => "{ modelOpen: false }"}

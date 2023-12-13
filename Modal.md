@@ -15,4 +15,4 @@ Using alpine JS the below code can be used to open modal on click of button.
                 %button.text-gray-500.hover:text-gray-700{"@click"=>"modelOpen = false"}
                   = raw x_circle_icon('h-6 w-6')
             .p-5 
-              %h1 content
+              %h1 Html/Haml content goes here.

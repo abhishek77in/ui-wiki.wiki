@@ -1,4 +1,6 @@
-![Screenshot 2023-12-18 at 2 41 38 PM](https://github.com/abhishek77in/ui-wiki/assets/56148328/76f1ff9f-8299-41ed-a6b2-53680b2271df)
+
+![Screenshot 2023-12-18 at 2 42 46 PM](https://github.com/abhishek77in/ui-wiki/assets/56148328/814a23a6-1e0d-4851-865c-b9ef800b625c)
+
 
 ### Selectbox
 ```haml
